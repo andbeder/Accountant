@@ -1,0 +1,53 @@
+# Transaction Classification Types
+# Each classification has business logic to help the LLM make better decisions
+
+- Classification: Vacation
+  Logic: Transactions involving airfare, hotels or gas outside of CT. Also restaurants outside of CT
+
+- Classification: Gas
+  Logic: Gas stations in CT, Pride, Citgo, Mobil
+
+- Classification: Media
+  Logic: Streaming services, nintendo, microsoft, xfinity, comcast
+
+- Classification: Food
+  Logic: Restaurants, food delivery, cafes, and dining expenses, Fresh City
+
+- Classification: Groceries
+  Logic: Purchases from grocery chains, Instacart, Mybigyexpresscheckout
+
+- Classification: Coffee
+  Logic: Starbucks and Dunkin, Anything with Coffee in its name
+
+- Classification: Utilities
+  Logic: Electric, gas, pest controlm Mosquito Joe
+
+- Classification: Healthcare
+  Logic: Medical appointments, prescriptions, dental, vision, and health insurance
+
+- Classification: Fitness
+  Logic: YMCA, Yoga
+
+- Classification: Entertainment
+  Logic: Movies, concerts, streaming services, games, and recreational activities
+
+- Classification: Transportation
+  Logic: Local gas, car maintenance, public transit, rideshare, and parking fees
+
+- Classification: Shopping
+  Logic: Clothing, electronics, home goods, and general retail purchases
+
+- Classification: Household
+  Logic: home depot, LL Bean, Wayfair, Walmart, Lowes, Do it best, Tractor Supply, Ace
+
+- Classification: Banking
+  Logic: ATM fees, bank charges, transfers, and financial service fees, credit card payments (i.e. Discover, Citi)
+
+- Classification: Income
+  Logic: Salary, wages, refunds, returns, and other money received, beginning balance, keep the change
+
+- Classification: Other
+  Logic: Miscellaneous transactions that don't fit other categories
+
+- Classification: Mortgage
+  Logic: Anything going to JPMORGAN CHASE

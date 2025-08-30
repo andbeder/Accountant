@@ -1,0 +1,11 @@
+# Checkbook Registry
+# This file tracks check numbers and their descriptions for classification
+# Format: Check number -> Description (used for LLM classification)
+# Descriptions should be descriptive enough for accurate categorization
+
+# Example entries:
+# 1001: "Grocery shopping at Stop & Shop"
+# 1002: "Electric bill payment to Eversource"
+# 1003: "Dentist appointment copay"
+
+# Add new checks below as they are identified from BoA images:

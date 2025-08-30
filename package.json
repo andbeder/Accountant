@@ -1,0 +1,17 @@
+{
+  "name": "accountant",
+  "version": "1.0.0",
+  "description": "CSV transaction classifier using vendor mapping",
+  "main": "accountant.js",
+  "scripts": {
+    "start": "node accountant.js"
+  },
+  "dependencies": {
+    "csv-parser": "^3.0.0",
+    "csv-writer": "^1.6.0",
+    "js-yaml": "^4.1.0"
+  },
+  "keywords": ["csv", "classification", "llm", "accounting"],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,42 @@
+# Prompt Configuration for Transaction Classification
+# This file controls how the LLM prompt is structured
+
+# Main prompt template - use {description} and {categories} as placeholders
+prompt_template: |
+  Classify this bank transaction: "{description}"
+
+  Available categories and their business logic:
+  {categories}
+
+  Based on the transaction description and the business logic above, choose the most appropriate category.
+
+  Answer with just the category name:
+
+# Batch prompt template - use {transactions} and {categories} as placeholders  
+batch_prompt_template: |
+  Classify these bank transactions. For each transaction, choose the most appropriate category.
+
+  Available categories and their business logic:
+  {categories}
+
+  Transactions to classify:
+  {transactions}
+
+  Respond with only the category names in order, one per line:
+
+# Additional instructions that can be customized
+instructions:
+  - "Be precise in your classification"
+  - "Consider the merchant name and transaction type"
+  - "If unsure between categories, choose the most specific one"
+  - "Always respond with exactly one category name"
+
+# Temperature and token settings for the LLM
+llm_settings:
+  temperature: 0.1
+  max_tokens: 1000
+
+# Debug settings
+debug:
+  show_full_response: true
+  show_reasoning: true
